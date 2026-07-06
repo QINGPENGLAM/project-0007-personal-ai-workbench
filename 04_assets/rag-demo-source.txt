@@ -1,0 +1,12 @@
+Personal AI Workbench Demo PDF
+
+Section 1: Core Goal
+The personal AI workbench should let a user upload a PDF, ask questions in natural language, and receive answers with source snippets.
+
+Section 2: Demo Facts
+The selected local chat model for this demo is qwen2.5:0.5b.
+The selected local embedding model for this demo is nomic-embed-text.
+The Open WebUI demo in this project is exposed at http://localhost:3001 on the host machine.
+
+Section 3: Success Criteria
+A successful demo should show that the system can retrieve content from the uploaded PDF and attach citations or source excerpts to the response.
